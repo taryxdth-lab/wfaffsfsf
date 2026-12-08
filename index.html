@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>B.T.Ad. สาขาคอมพิวเตอร์ธุรกิจดิจิทัล</title>
+<meta name="claude:search" content="Promotional website prototype for a digital business computer program at B.T.Ad. college. Ten sections: home, about, portfolio with filter, activities, careers, admission, news with search, contact, FAQ accordion, about the site. Bright blue, violet and coral cards. Similar to a school or college landing site.">
+<meta name="description" content="เว็บไซต์ต้นแบบแนะนำสาขาคอมพิวเตอร์ธุรกิจดิจิทัล B.T.Ad.">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>tailwind.config={theme:{extend:{colors:{p:'#2563EB',pc:'#DBE1FF',opc:'#00174B',t:'#6D3BD7',tc:'#E9DDFF',s:'#008395',sc:'#D4F7FF',co:'#FFECED',y:'#FDE68A',yc:'#FFF0BF',ink:'#172554',mute:'#434655',ol:'#DFE1F4',lo:'#F3F4F6',sf:'#EEF0FF'},borderRadius:{md:'16px',lg:'20px',xl:'28px'},fontFamily:{d:['Poppins','Noto Sans Thai','sans-serif'],b:['Noto Sans Thai','sans-serif']}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&family=Poppins:wght@600;700;800&family=Material+Symbols+Outlined&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/fx.css">
+</head>
+<body>
+<header class="sticky top-0 z-40 bg-white border-b border-ol">
+ <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between gap-4">
+  <a href="#home" class="flex items-center gap-2 shrink-0"><span class="w-10 h-10 rounded-md bg-gradient-to-br from-p to-[#8B5CF6] text-white grid place-items-center shadow-sm"><i class="ms">terminal</i></span><span class="leading-tight"><b class="font-d block text-sm">B.T.Ad.</b><small class="text-xs text-mute">Digital Business Computer</small></span></a>
+  <nav id="nav" aria-label="เมนูหลัก" class="hidden lg:flex gap-1"></nav>
+  <div class="flex items-center gap-2"><a href="#admission" class="hidden sm:inline-flex px-5 py-2.5 rounded-full bg-p text-white text-sm font-semibold">สมัครเรียน</a>
+  <button id="mb" aria-label="เปิด/ปิดเมนู" aria-expanded="false" class="lg:hidden w-11 h-11 rounded-full bg-lo grid place-items-center"><i class="ms">menu</i></button></div>
+ </div>
+ <nav id="mn" aria-label="เมนูมือถือ" class="hidden lg:hidden border-t border-ol px-6 py-4 grid-cols-2 gap-2"></nav>
+</header>
+<main id="app" class="min-h-[70vh]"></main>
+<footer class="bg-ink text-white pt-12 pb-8">
+ <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-8 pb-8 border-b border-white/20">
+  <div class="md:col-span-2"><b>[ชื่อสถานศึกษาอย่างเป็นทางการ]</b><p class="text-sm text-white/80 mt-2 max-w-md">สาขาคอมพิวเตอร์ธุรกิจดิจิทัล • Bangkok Business Administration Technological College<br>ข้อมูลในเว็บไซต์นี้เป็นต้นแบบ รอตรวจสอบจากสถานศึกษา</p></div>
+  <div><b>ลิงก์สำคัญ</b><ul class="text-sm text-white/80 mt-2 space-y-1"><li><a href="#faq">คำถามที่พบบ่อย</a></li><li><a href="#about-site">เกี่ยวกับเว็บไซต์</a></li><li><a href="#home">กลับหน้าแรก</a></li></ul></div>
+  <div><b>ติดต่อ</b><ul class="text-sm text-white/80 mt-2 space-y-1"><li>[หมายเลขโทรศัพท์]</li><li>[อีเมลติดต่อ]</li></ul></div>
+ </div>
+ <p class="max-w-7xl mx-auto px-6 pt-6 text-sm text-white/70">© 2026 B.T.Ad. Digital Business Computer • ปรับปรุงล่าสุด 8 ธ.ค. 2569</p>
+</footer>
+<button id="up" aria-label="กลับด้านบน" class="hidden fixed right-4 bottom-6 w-12 h-12 rounded-full bg-p text-white shadow-lg grid place-items-center z-30"><i class="ms">arrow_upward</i></button>
+<script src="assets/js/pixel.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

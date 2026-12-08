@@ -1,0 +1,8 @@
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:6rem}
+body{font-family:'Noto Sans Thai',sans-serif;color:#172554;background:#fff}
+.ms{font-family:'Material Symbols Outlined';font-style:normal;font-size:24px;line-height:1;display:inline-block;width:1em;overflow:hidden;white-space:nowrap}
+.lift{transition:transform .2s cubic-bezier(.2,0,0,1)}.lift:hover{transform:translateY(-4px)}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #2563EB;outline-offset:2px}
+details[open] summary .ms{transform:rotate(180deg)}
+@media (prefers-reduced-motion:reduce){.lift{transition:none}.lift:hover{transform:none}html{scroll-behavior:auto!important}}
